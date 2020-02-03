@@ -62,7 +62,7 @@ There ought to be a batch job that does the whole operation.
 
 # Scripts
 
-When this is a bit mature, put these (or their successors) in the repository somewhere.
+When this is a bit more mature, put these (or their successors) in the repository somewhere.
 
 split-csv.sh:
 
