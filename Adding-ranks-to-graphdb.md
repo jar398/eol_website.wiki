@@ -14,9 +14,9 @@ There ought to be a batch job that does the whole operation.
   what we expect, since columns could conceivably change from one DH 
   version to the next.  The columns we want are:
 
-    * taxonID, which we expect in the column 1 (first column)
-    * taxonRank, which we expect in column 8
-    * EOLid, which we expect in column 13 (not currently used)
+  * taxonID, which we expect in the column 1 (first column)
+  * taxonRank, which we expect in column 8
+  * EOLid, which we expect in column 13 (not currently used)
 
   If these change, the following `cut` command will need to be modified.
 
